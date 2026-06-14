@@ -1,0 +1,2638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Skyflow BS International | Capital Advisory, Investment &amp; Investor Facilitation in Ghana</title>
+<meta name="description" content="Skyflow BS International is a finance-led advisory firm in Accra, Ghana, offering Capital Advisory &amp; Corporate Finance, Investment Portfolio Services, and Investor Facilitation Services across Ghana and global markets." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+/* ============================================
+   Skyflow BS International — Stylesheet
+   ============================================ */
+
+:root {
+  --dark-blue: #0A2F5A;
+  --dark-blue-2: #071F3D;
+  --dark-blue-3: #0E3A6E;
+  --light-blue: #B0CCDF;
+  --light-blue-2: #C5D8EC;
+  --gold: #C8A951;
+  --gold-light: #E2CD8C;
+  --cyan: #8FE0FA;
+  --cyan-glow: rgba(143, 224, 250, 0.55);
+  --white: #FFFFFF;
+  --off-white: #F6F8FB;
+  --text-dark: #16212E;
+  --text-grey: #5A6B7D;
+  --border-soft: rgba(10, 47, 90, 0.08);
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --container-width: 1200px;
+  --radius: 14px;
+  --transition: 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background: var(--white);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+/* ============ TYPOGRAPHY ============ */
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--dark-blue);
+  line-height: 1.15;
+}
+
+h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); font-weight: 700; }
+h2 { font-size: clamp(2rem, 4vw, 2.9rem); }
+h3 { font-size: 1.4rem; }
+
+.text-gold { color: var(--gold); }
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.eyebrow.center { text-align: center; }
+.eyebrow-light { color: var(--gold-light); }
+
+.section-title {
+  margin-bottom: 18px;
+}
+
+.section-title.center { text-align: center; }
+.title-light { color: var(--white); }
+
+.section-lead {
+  color: var(--text-grey);
+  font-size: 1.08rem;
+  max-width: 640px;
+}
+
+.section-lead.center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.lead-light {
+  color: var(--light-blue-2);
+  font-size: 1.05rem;
+}
+
+/* ============ BUTTONS ============ */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 30px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition), background var(--transition), color var(--transition);
+  white-space: nowrap;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--dark-blue-2);
+  box-shadow: 0 8px 24px rgba(200, 169, 81, 0.35);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(200, 169, 81, 0.45);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--dark-blue);
+  color: var(--dark-blue);
+}
+
+.btn-outline:hover {
+  background: var(--dark-blue);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* ============ SCROLL PROGRESS ============ */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--cyan));
+  z-index: 1000;
+  pointer-events: none;
+}
+
+/* ============ CUSTOM CURSOR ============ */
+
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 999;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  box-shadow: 0 0 10px rgba(200, 169, 81, 0.8);
+}
+
+.cursor-ring {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(200, 169, 81, 0.5);
+  transition: width 0.25s ease, height 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.cursor-ring.is-hovering {
+  width: 56px;
+  height: 56px;
+  background: rgba(200, 169, 81, 0.1);
+  border-color: var(--gold);
+}
+
+body.custom-cursor,
+body.custom-cursor a,
+body.custom-cursor button,
+body.custom-cursor input,
+body.custom-cursor textarea,
+body.custom-cursor select,
+body.custom-cursor label {
+  cursor: none;
+}
+
+/* ============ HEADER ============ */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(10, 47, 90, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition: box-shadow 0.25s ease;
+}
+
+.site-header.scrolled {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  transition: padding 0.25s ease;
+}
+
+.site-header.scrolled .header-inner {
+  padding-top: 9px;
+  padding-bottom: 9px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+}
+
+.logo-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--dark-blue-2);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.logo-text {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: var(--white);
+  line-height: 1.2;
+}
+
+.logo-text em {
+  font-style: normal;
+  color: var(--gold-light);
+}
+
+.logo-text small {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.4em;
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--light-blue-2);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav a {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--light-blue-2);
+  transition: color var(--transition);
+  position: relative;
+}
+
+.nav a:hover {
+  color: var(--gold-light);
+}
+
+.header-cta {
+  padding: 11px 24px;
+  font-size: 0.88rem;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 38px;
+  height: 38px;
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  height: 2px;
+  width: 18px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: 2px;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+/* ============ HERO ============ */
+
+.hero {
+  position: relative;
+  background: radial-gradient(ellipse at top right, var(--dark-blue-3) 0%, var(--dark-blue-2) 55%, #051527 100%);
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.hero::before,
+.section-dark::before,
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(200, 169, 81, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200, 169, 81, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 0%, transparent 75%);
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 0%, transparent 75%);
+  pointer-events: none;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 40px;
+  padding-top: 80px;
+  padding-bottom: 90px;
+}
+
+.hero-content,
+.hero-visual {
+  min-width: 0;
+}
+
+.hero-content h1 {
+  color: var(--white);
+  margin-bottom: 22px;
+}
+
+.hero-lead {
+  color: var(--light-blue-2);
+  font-size: 1.1rem;
+  max-width: 540px;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.hero .btn-outline {
+  border-color: rgba(255,255,255,0.4);
+  color: var(--white);
+}
+
+.hero .btn-outline:hover {
+  background: var(--white);
+  color: var(--dark-blue-2);
+}
+
+.hero-badges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.hero-badge {
+  border-left: 2px solid var(--gold);
+  padding-left: 14px;
+}
+
+.hero-badge-title {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--white);
+  margin-bottom: 4px;
+}
+
+.hero-badge-text {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--light-blue-2);
+  opacity: 0.85;
+}
+
+/* ============ GLOBE ============ */
+
+.hero-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.globe-wrap {
+  position: relative;
+  width: 480px;
+  max-width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.globe {
+  position: absolute;
+  inset: 18%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 30%, rgba(143, 224, 250, 0.16) 0%, rgba(14, 58, 110, 0.32) 45%, rgba(7, 31, 61, 0.78) 100%);
+  box-shadow:
+    0 0 0 1px rgba(143, 224, 250, 0.25),
+    0 0 70px rgba(143, 224, 250, 0.18),
+    inset 0 0 60px rgba(143, 224, 250, 0.1);
+  overflow: hidden;
+  animation: globe-float 8s ease-in-out infinite;
+}
+
+.globe-scan {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+
+.globe-scan::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(143, 224, 250, 0.3) 18deg, transparent 50deg, transparent 360deg);
+  animation: globe-rotate 7s linear infinite;
+}
+
+.globe-atmosphere {
+  position: absolute;
+  inset: 12%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 50%, transparent 62%, rgba(143, 224, 250, 0.22) 76%, transparent 86%);
+  filter: blur(8px);
+  animation: globe-float 8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.globe-grid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 4px var(--cyan-glow));
+}
+
+.globe-grid .grid-line {
+  fill: none;
+  stroke: rgba(180, 235, 252, 0.5);
+  stroke-width: 0.55;
+}
+
+.globe-grid .grid-outline {
+  stroke: rgba(180, 235, 252, 0.8);
+  stroke-width: 0.9;
+}
+
+.globe-grid .network-node {
+  fill: var(--cyan);
+  stroke: none;
+  opacity: 0.9;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pin-pulse-soft 2.8s ease-in-out infinite;
+  animation-delay: var(--pulse-delay, 0s);
+}
+
+@keyframes pin-pulse-soft {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.8); }
+}
+
+.globe-shine {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 28% 22%, rgba(255, 255, 255, 0.35) 0%, transparent 32%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.globe-star {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 8px 2px var(--cyan-glow);
+  animation: star-twinkle 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.star-1 { width: 5px; height: 5px; top: 10%; left: 14%; animation-delay: 0s; }
+.star-2 { width: 3px; height: 3px; top: 22%; left: 26%; animation-delay: 1s; }
+.star-3 { width: 4px; height: 4px; top: 78%; right: 10%; animation-delay: 2s; }
+
+@keyframes star-twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.3); }
+}
+
+.globe-pin {
+  position: absolute;
+  top: 38%;
+  left: 30%;
+  width: 14px;
+  height: 14px;
+  z-index: 2;
+}
+
+.pin-dot {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 12px rgba(200, 169, 81, 0.9);
+}
+
+.pin-ping {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--gold);
+  opacity: 0.6;
+  animation: pin-pulse 2.4s ease-out infinite;
+}
+
+.globe-pin-label {
+  position: absolute;
+  top: 41%;
+  left: 40%;
+  transform: translateY(-50%);
+  background: rgba(7, 31, 61, 0.78);
+  border: 1px solid rgba(200, 169, 81, 0.4);
+  color: var(--white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.orbit-ring {
+  position: absolute;
+  border: 1px dashed rgba(200, 169, 81, 0.25);
+  border-radius: 50%;
+}
+
+.ring-1 { inset: 6%; }
+.ring-2 { inset: -2%; border-color: rgba(176, 204, 223, 0.18); }
+
+.orbit {
+  position: absolute;
+  inset: 0;
+  animation: spin 40s linear infinite;
+  animation-delay: var(--delay, 0s);
+  pointer-events: none;
+}
+
+.orbit-node {
+  position: absolute;
+  top: calc(50% - var(--radius, 190px));
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  pointer-events: auto;
+  padding: 0;
+}
+
+.node-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  animation: spin-reverse 40s linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.node-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--dark-blue);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+  border: 2px solid var(--gold);
+  transition: transform var(--transition), background var(--transition), color var(--transition);
+}
+
+.node-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.node-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--white);
+  background: rgba(7, 31, 61, 0.7);
+  border: 1px solid rgba(200, 169, 81, 0.3);
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.orbit-node:hover .node-icon,
+.orbit-node:focus-visible .node-icon {
+  transform: scale(1.12);
+  background: var(--gold);
+  color: var(--dark-blue-2);
+}
+
+.globe-wrap:hover .orbit,
+.globe-wrap:hover .node-inner,
+.globe-wrap:hover .globe,
+.globe-wrap:hover .globe-atmosphere,
+.globe-wrap:hover .pin-ping,
+.globe-wrap:hover .globe-scan::before,
+.globe-wrap:hover .network-node,
+.globe-wrap:hover .globe-star {
+  animation-play-state: paused;
+}
+
+.globe-hint {
+  margin-top: 28px;
+  font-size: 0.85rem;
+  color: var(--light-blue-2);
+  opacity: 0.75;
+  letter-spacing: 0.04em;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spin-reverse {
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes globe-rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes globe-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pin-pulse {
+  0% { transform: scale(1); opacity: 0.6; }
+  70% { transform: scale(2.8); opacity: 0; }
+  100% { transform: scale(2.8); opacity: 0; }
+}
+
+/* ============ TICKER ============ */
+
+.ticker-bar {
+  background: var(--dark-blue-2);
+  border-top: 1px solid rgba(200, 169, 81, 0.25);
+}
+
+.ticker-inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 28px;
+  flex-wrap: wrap;
+  font-size: 0.88rem;
+}
+
+.ticker-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  color: var(--gold);
+  padding: 4px 12px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+}
+
+.ticker-label::before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ADE80;
+  box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7);
+  animation: live-pulse 2s ease-out infinite;
+}
+
+.ticker-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--white);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+.ticker-pair {
+  color: var(--light-blue-2);
+  font-weight: 600;
+}
+
+.ticker-divider {
+  flex: 1;
+}
+
+.ticker-time {
+  color: var(--light-blue-2);
+  opacity: 0.7;
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+}
+
+@keyframes live-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.65); }
+  70% { box-shadow: 0 0 0 6px rgba(74, 222, 128, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+}
+
+/* ============ SECTIONS ============ */
+
+.section {
+  padding: 100px 0;
+}
+
+.section-alt {
+  background: var(--off-white);
+}
+
+.section-dark {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, var(--dark-blue-2), var(--dark-blue));
+  color: var(--white);
+}
+
+/* ============ PILLARS / SERVICES ============ */
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 56px;
+}
+
+.pillar-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(10, 47, 90, 0.05);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  overflow: hidden;
+}
+
+.pillar-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, rgba(200, 169, 81, 0.12), transparent 60%);
+  opacity: 0;
+  transition: opacity var(--transition);
+  pointer-events: none;
+}
+
+.pillar-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 50px rgba(10, 47, 90, 0.12);
+  border-color: rgba(200, 169, 81, 0.4);
+}
+
+.pillar-card:hover::after {
+  opacity: 1;
+}
+
+.pillar-index {
+  position: absolute;
+  top: 28px;
+  right: 32px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--light-blue);
+  opacity: 0.7;
+}
+
+.pillar-card-featured {
+  border: 1px solid var(--gold);
+  background: linear-gradient(180deg, #FFFFFF 0%, #FBF6E9 100%);
+}
+
+.pillar-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--dark-blue);
+  color: var(--gold-light);
+  margin-bottom: 22px;
+  transition: transform var(--transition), background var(--transition);
+}
+
+.pillar-card:hover .pillar-icon {
+  transform: scale(1.08) rotate(-4deg);
+  background: var(--gold);
+  color: var(--dark-blue-2);
+}
+
+.pillar-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.pillar-card h3 {
+  margin-bottom: 12px;
+}
+
+.pillar-card > p {
+  color: var(--text-grey);
+  font-size: 0.96rem;
+  margin-bottom: 20px;
+}
+
+.pillar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 26px;
+  flex: 1;
+}
+
+.pillar-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.pillar-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.pillar-link {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  color: var(--dark-blue);
+  font-weight: 800;
+  font-size: 0.92rem;
+  cursor: pointer;
+  padding: 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color var(--transition), color var(--transition);
+}
+
+.pillar-link:hover {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.link-arrow {
+  display: inline-block;
+  transition: transform var(--transition);
+}
+
+.pillar-link:hover .link-arrow {
+  transform: translateX(4px);
+}
+
+/* ============ BENEFITS ============ */
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+
+.benefit-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  text-align: left;
+  border: 1px solid var(--border-soft);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.benefit-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(10, 47, 90, 0.08);
+}
+
+.benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--light-blue-2);
+  color: var(--dark-blue);
+  margin-bottom: 18px;
+}
+
+.benefit-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.benefit-card h3 {
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.benefit-card p {
+  color: var(--text-grey);
+  font-size: 0.92rem;
+}
+
+/* ============ PROCESS ============ */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  margin-top: 56px;
+}
+
+.process-step {
+  position: relative;
+  padding-top: 26px;
+  border-top: 2px solid var(--gold);
+}
+
+.process-number {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--light-blue);
+  margin-bottom: 10px;
+}
+
+.process-step h3 {
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+
+.process-step p {
+  color: var(--text-grey);
+  font-size: 0.88rem;
+}
+
+/* ============ MARKETS ============ */
+
+.market-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 50px;
+}
+
+.market-card {
+  position: relative;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(200, 169, 81, 0.25);
+  border-radius: var(--radius);
+  padding: 30px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  transition: transform var(--transition), border-color var(--transition), background var(--transition);
+}
+
+a.market-card {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+a.market-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+  background: rgba(255,255,255,0.07);
+}
+
+.market-card-link-icon {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 169, 81, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold-light);
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity var(--transition), transform var(--transition), background var(--transition);
+}
+
+.market-card-link-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+a.market-card:hover .market-card-link-icon {
+  opacity: 1;
+  transform: translate(0, 0);
+  background: var(--gold);
+  color: var(--dark-blue-2);
+}
+
+.market-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--light-blue-2);
+  font-weight: 700;
+}
+
+.market-value {
+  font-family: var(--font-mono);
+  font-size: clamp(1.35rem, 4vw, 1.85rem);
+  font-weight: 700;
+  color: var(--gold-light);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.market-meta {
+  font-size: 0.8rem;
+  color: var(--light-blue-2);
+  opacity: 0.7;
+  font-family: var(--font-mono);
+}
+
+.market-disclaimer {
+  text-align: center;
+  margin-top: 32px;
+  font-size: 0.82rem;
+  color: var(--light-blue-2);
+  opacity: 0.6;
+}
+
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.resource-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid rgba(200, 169, 81, 0.3);
+  border-radius: 999px;
+  background: rgba(255,255,255,0.03);
+  color: var(--light-blue-2);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color var(--transition), background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.resource-link:hover {
+  border-color: var(--gold);
+  background: rgba(200, 169, 81, 0.1);
+  color: var(--gold-light);
+  transform: translateY(-3px);
+}
+
+.resource-icon {
+  display: flex;
+  width: 18px;
+  height: 18px;
+}
+
+.resource-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.resource-arrow {
+  opacity: 0.6;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.resource-link:hover .resource-arrow {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+/* ============ ABOUT / LEADERSHIP ============ */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.about-content p {
+  margin-bottom: 18px;
+}
+
+.about-content p:last-child {
+  color: var(--text-grey);
+}
+
+.leadership-card {
+  background: var(--white);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: 0 10px 40px rgba(10, 47, 90, 0.05);
+}
+
+.leader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.leader-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--dark-blue);
+  color: var(--gold-light);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.leader h3 {
+  font-size: 1.1rem;
+  margin-bottom: 2px;
+}
+
+.leader-name {
+  color: var(--text-grey);
+  font-size: 0.88rem;
+}
+
+.leadership-card > p {
+  color: var(--text-grey);
+  font-size: 0.94rem;
+}
+
+/* ============ LOCATION ============ */
+
+.location-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 28px;
+  margin-top: 50px;
+  align-items: stretch;
+}
+
+.location-card {
+  background: var(--dark-blue);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.location-card h3 {
+  color: var(--white);
+  margin-bottom: 14px;
+}
+
+.location-card address {
+  font-style: normal;
+  color: var(--light-blue-2);
+  margin-bottom: 22px;
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.location-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.location-contacts li {
+  font-size: 0.94rem;
+  color: var(--light-blue-2);
+}
+
+.location-contacts a {
+  color: var(--gold-light);
+  font-weight: 700;
+}
+
+.location-contacts a:hover {
+  text-decoration: underline;
+}
+
+.location-map {
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-height: 320px;
+  border: 1px solid var(--border-soft);
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border: 0;
+}
+
+/* ============ CONTACT FORM ============ */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 60px;
+}
+
+.contact-list {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-list li {
+  font-size: 0.96rem;
+  color: var(--light-blue-2);
+}
+
+.contact-form {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 36px;
+  color: var(--text-dark);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--dark-blue);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 12px 14px;
+  border: 1.5px solid var(--border-soft);
+  border-radius: 8px;
+  background: var(--off-white);
+  color: var(--text-dark);
+  transition: border-color var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.form-success {
+  display: none;
+  margin-top: 16px;
+  padding: 14px 16px;
+  background: rgba(200, 169, 81, 0.12);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: var(--dark-blue);
+  text-align: center;
+}
+
+.form-success.visible {
+  display: block;
+}
+
+/* ============ MODAL ============ */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 31, 61, 0.65);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition), visibility var(--transition);
+  padding: 24px;
+}
+
+.modal-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 40px;
+  max-width: 540px;
+  width: 100%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  transform: translateY(20px);
+  transition: transform var(--transition);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.3);
+}
+
+.modal-overlay.open .modal {
+  transform: translateY(0);
+}
+
+.modal-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border-soft);
+  background: var(--off-white);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--text-grey);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition), color var(--transition);
+}
+
+.modal-close:hover {
+  background: var(--gold);
+  color: var(--dark-blue-2);
+}
+
+.modal h3 {
+  margin-bottom: 14px;
+  padding-right: 30px;
+}
+
+.modal p {
+  color: var(--text-grey);
+  margin-bottom: 18px;
+}
+
+.modal-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.modal-list li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 0.94rem;
+  color: var(--text-dark);
+}
+
+.modal-list li strong {
+  color: var(--dark-blue);
+}
+
+.modal-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5em;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+/* ============ FOOTER ============ */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  background: var(--dark-blue-2);
+  color: var(--light-blue-2);
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 48px;
+  padding: 64px 28px 48px;
+}
+
+.footer-logo {
+  margin-bottom: 14px;
+}
+
+.footer-brand p {
+  font-size: 0.9rem;
+  opacity: 0.75;
+  max-width: 320px;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 16px;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-links a {
+  display: block;
+  padding: 6px 0;
+  font-size: 0.92rem;
+  opacity: 0.8;
+  transition: opacity var(--transition), color var(--transition);
+}
+
+.footer-links a:hover {
+  opacity: 1;
+  color: var(--gold-light);
+}
+
+.footer-contact p {
+  font-size: 0.92rem;
+  margin-bottom: 10px;
+  opacity: 0.85;
+}
+
+.footer-contact a:hover {
+  color: var(--gold-light);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 22px 0;
+}
+
+.footer-bottom p {
+  text-align: center;
+  font-size: 0.82rem;
+  opacity: 0.6;
+}
+
+/* ============ SCROLL REVEAL ============ */
+
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0s);
+}
+
+[data-reveal].in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ============ RESPONSIVE ============ */
+
+@media (max-width: 1024px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    padding-top: 56px;
+    text-align: center;
+  }
+
+  .hero-content { order: 2; }
+  .hero-visual { order: 1; }
+
+  .hero-lead { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
+  .hero-badges { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; text-align: left; }
+
+  .pillars,
+  .benefits-grid,
+  .market-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid,
+  .location-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav, .header-cta {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-header.nav-open .nav {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--dark-blue-2);
+    padding: 20px 28px;
+    gap: 16px;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .site-header.nav-open .header-cta {
+    display: inline-flex;
+    position: absolute;
+    top: 100%;
+    right: 28px;
+    margin-top: 168px;
+  }
+
+  .pillars,
+  .benefits-grid,
+  .market-grid,
+  .process-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .globe-wrap {
+    width: 290px;
+  }
+
+  .orbit-node {
+    top: calc(50% - 100px);
+  }
+
+  .node-label {
+    font-size: 0.68rem;
+    padding: 4px 9px;
+  }
+
+  .node-icon {
+    width: 46px;
+    height: 46px;
+  }
+
+  .node-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .globe-pin-label {
+    font-size: 0.62rem;
+    padding: 3px 9px;
+  }
+
+  .ticker-inner {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .ticker-divider {
+    display: none;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">S</span>
+      <span class="logo-text">SKYFLOW <em>BS</em><br /><small>INTERNATIONAL</small></span>
+    </a>
+
+    <nav class="nav" id="primaryNav">
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#markets">Markets</a>
+      <a href="#about">About</a>
+      <a href="#location">Location</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-gold header-cta">Book a Call</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <p class="eyebrow">Capital Advisory &middot; Investment Portfolios &middot; Investor Facilitation</p>
+        <h1>Your Gateway to <span class="text-gold">Capital, Investment</span> &amp; Growth in Ghana</h1>
+        <p class="hero-lead">
+          Skyflow BS International is a finance-led advisory firm connecting Ghanaian
+          businesses and global investors to the right funding, markets and opportunities
+          &mdash; with end-to-end execution and complete confidentiality, every step of the way.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-gold">Book a Consultation</a>
+          <a href="#services" class="btn btn-outline">Explore Our Services</a>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-badge">
+            <span class="hero-badge-title">Finance-Led Team</span>
+            <span class="hero-badge-text">Senior advisors with banking &amp; capital markets experience</span>
+          </div>
+          <div class="hero-badge">
+            <span class="hero-badge-title">Local &amp; Global Reach</span>
+            <span class="hero-badge-text">Ghana&rsquo;s DFIs to international institutions</span>
+          </div>
+          <div class="hero-badge">
+            <span class="hero-badge-title">Fully Confidential</span>
+            <span class="hero-badge-text">Every mandate handled with discretion</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="globe-wrap" id="globeWrap">
+          <div class="globe-atmosphere"></div>
+
+          <div class="globe">
+            <svg class="globe-grid" viewBox="0 0 200 200" aria-hidden="true">
+              <!-- silhouette / outline -->
+              <circle class="grid-line grid-outline" cx="100" cy="100" r="98" />
+              <!-- meridians (lines of longitude, pole to pole) -->
+              <line class="grid-line" x1="100" y1="2" x2="100" y2="198" />
+              <ellipse class="grid-line" cx="100" cy="100" rx="22" ry="98" />
+              <ellipse class="grid-line" cx="100" cy="100" rx="48" ry="98" />
+              <ellipse class="grid-line" cx="100" cy="100" rx="74" ry="98" />
+              <!-- parallels (lines of latitude) -->
+              <ellipse class="grid-line" cx="100" cy="100" rx="98" ry="30" />
+              <ellipse class="grid-line" cx="100" cy="53" rx="86" ry="26" />
+              <ellipse class="grid-line" cx="100" cy="147" rx="86" ry="26" />
+              <ellipse class="grid-line" cx="100" cy="16" rx="50" ry="15" />
+              <ellipse class="grid-line" cx="100" cy="184" rx="50" ry="15" />
+              <g class="globe-network">
+                <circle class="network-node" cx="100" cy="2" r="2.6" style="--pulse-delay: 0s;" />
+                <circle class="network-node" cx="100" cy="198" r="2.6" style="--pulse-delay: 0.5s;" />
+                <circle class="network-node" cx="2" cy="100" r="2.2" style="--pulse-delay: 1s;" />
+                <circle class="network-node" cx="198" cy="100" r="2.2" style="--pulse-delay: 1.5s;" />
+                <circle class="network-node" cx="186" cy="53" r="2.4" style="--pulse-delay: 2s;" />
+                <circle class="network-node" cx="14" cy="147" r="2.4" style="--pulse-delay: 2.5s;" />
+              </g>
+            </svg>
+            <div class="globe-scan"></div>
+            <div class="globe-shine"></div>
+            <div class="globe-pin" title="Accra, Ghana">
+              <span class="pin-ping"></span>
+              <span class="pin-dot"></span>
+            </div>
+          </div>
+          <span class="globe-star star-1"></span>
+          <span class="globe-star star-2"></span>
+          <span class="globe-star star-3"></span>
+          <span class="globe-pin-label">Accra, Ghana &mdash; HQ</span>
+
+          <div class="orbit-ring ring-1"></div>
+          <div class="orbit-ring ring-2"></div>
+
+          <div class="orbit" style="--delay:0s; --radius:172px;">
+            <button class="orbit-node" data-service="capital" aria-haspopup="dialog">
+              <span class="node-inner" style="--delay:0s;">
+                <span class="node-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/><path d="M14 6h6v6"/></svg>
+                </span>
+                <span class="node-label">Capital Advisory</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="orbit" style="--delay:-13.33s; --radius:172px;">
+            <button class="orbit-node" data-service="investment" aria-haspopup="dialog">
+              <span class="node-inner" style="--delay:-13.33s;">
+                <span class="node-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                </span>
+                <span class="node-label">Investment Portfolios</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="orbit" style="--delay:-26.66s; --radius:172px;">
+            <button class="orbit-node" data-service="facilitation" aria-haspopup="dialog">
+              <span class="node-inner" style="--delay:-26.66s;">
+                <span class="node-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/><path d="M3 12h18"/></svg>
+                </span>
+                <span class="node-label">Investor Facilitation</span>
+              </span>
+            </button>
+          </div>
+        </div>
+        <p class="globe-hint">Tap a service to explore what we offer</p>
+      </div>
+    </div>
+
+    <!-- Live ticker -->
+    <div class="ticker-bar">
+      <div class="container ticker-inner">
+        <span class="ticker-label">Live Market</span>
+        <span class="ticker-item">
+          <span class="ticker-pair">USD / GHS</span>
+          <span id="fxRate">Loading&hellip;</span>
+        </span>
+        <span class="ticker-divider"></span>
+        <span class="ticker-time" id="fxTime"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow center">What We Offer</p>
+      <h2 class="section-title center">Three Pillars, One Trusted Partner</h2>
+      <p class="section-lead center">
+        From raising capital and managing investments to getting your business
+        operating in Ghana &mdash; we cover the full journey under one roof.
+      </p>
+
+      <div class="pillars">
+        <article class="pillar-card" data-reveal style="--reveal-delay: 0s;">
+          <span class="pillar-index">01</span>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/><path d="M14 6h6v6"/></svg>
+          </div>
+          <h3>Capital Advisory &amp; Corporate Finance</h3>
+          <p>We connect businesses to the right funding &mdash; from Ghana&rsquo;s commercial banks and DFIs to international development finance and private equity &mdash; and provide expert restructuring and corporate advisory.</p>
+          <ul class="pillar-list">
+            <li>Local Capital Raising (Ghana)</li>
+            <li>DBG, EXIM &amp; ADB Financing</li>
+            <li>GSE Listing Advisory</li>
+            <li>International Development Finance</li>
+            <li>Private Equity Placement</li>
+            <li>Business &amp; Debt Restructuring</li>
+            <li>Mergers &amp; Acquisitions</li>
+          </ul>
+          <button class="pillar-link" data-service="capital">View all services <span class="link-arrow">&rarr;</span></button>
+        </article>
+
+        <article class="pillar-card pillar-card-featured" data-reveal style="--reveal-delay: 0.12s;">
+          <span class="pillar-index">02</span>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+          </div>
+          <h3>Investment Portfolio Services</h3>
+          <p>Carefully curated investment opportunities across Ghana and global markets &mdash; secure, transparent, and fully investor-controlled. You decide where your money goes; we provide the intelligence.</p>
+          <ul class="pillar-list">
+            <li>Real Estate &amp; Property</li>
+            <li>Treasury Bills &amp; Government Securities</li>
+            <li>Ghana Stock Exchange Equities</li>
+            <li>International Stock Markets</li>
+            <li>Fixed Income &amp; Global Bonds</li>
+            <li>REITs</li>
+            <li>Commodities &amp; Precious Metals</li>
+          </ul>
+          <button class="pillar-link" data-service="investment">View all services <span class="link-arrow">&rarr;</span></button>
+        </article>
+
+        <article class="pillar-card" data-reveal style="--reveal-delay: 0.24s;">
+          <span class="pillar-index">03</span>
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/><path d="M3 12h18"/></svg>
+          </div>
+          <h3>Investor Facilitation Services</h3>
+          <p>Your trusted gateway to doing business in Ghana. We guide foreign and local investors through every regulatory, legal and commercial requirement &mdash; from registration to full operation.</p>
+          <ul class="pillar-list">
+            <li>Business Registration</li>
+            <li>GIPC Registration &amp; Incentives</li>
+            <li>Free Zones Registration</li>
+            <li>Permits, Licences &amp; Approvals</li>
+            <li>Banking Setup</li>
+            <li>Land Acquisition Advisory</li>
+            <li>Tax Planning &amp; GRA Compliance</li>
+          </ul>
+          <button class="pillar-link" data-service="facilitation">View all services <span class="link-arrow">&rarr;</span></button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY US / BENEFITS ============ -->
+  <section class="section section-alt" id="why-us">
+    <div class="container">
+      <p class="eyebrow center">Why Choose Us</p>
+      <h2 class="section-title center">Why Businesses Across Ghana &amp; Africa Choose Skyflow</h2>
+
+      <div class="benefits-grid">
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0.0s;">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l3 6 6 .9-4.5 4.4 1 6.2L12 16.5 6.5 19.5l1-6.2L3 8.9 9 8z"/></svg>
+          </div>
+          <h3>Finance-Led Team</h3>
+          <p>Senior advisors with deep capital markets and banking experience guide every mandate.</p>
+        </div>
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0.08s;">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 6.1 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6.1-4-9s1.5-6.3 4-9z"/></svg>
+          </div>
+          <h3>Local &amp; Global Reach</h3>
+          <p>Strong relationships with Ghana&rsquo;s DFIs and leading international institutions.</p>
+        </div>
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0.16s;">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12l5 5L20 7"/></svg>
+          </div>
+          <h3>End-to-End Execution</h3>
+          <p>From strategy through to transaction close &mdash; we stay with you at every stage.</p>
+        </div>
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0.24s;">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="11" width="16" height="9" rx="1.5"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          </div>
+          <h3>Fully Confidential</h3>
+          <p>All mandates are handled with the highest level of professional discretion.</p>
+        </div>
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0.32s;">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 4v5c0 5-3.4 8.7-8 11-4.6-2.3-8-6-8-11V6z"/></svg>
+          </div>
+          <h3>Regulatory Expertise</h3>
+          <p>Deep regulatory knowledge cuts through complexity, so you can focus on growth.</p>
+        </div>
+        <div class="benefit-card" data-reveal style="--reveal-delay: 0.4s;">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6"/></svg>
+          </div>
+          <h3>Pan-African Reach</h3>
+          <p>From Accra to Kumasi and across the region &mdash; we have Ghana covered.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section class="section" id="process">
+    <div class="container">
+      <p class="eyebrow center">How We Work</p>
+      <h2 class="section-title center">Our Process, Start to Finish</h2>
+
+      <div class="process-grid">
+        <div class="process-step" data-reveal style="--reveal-delay: 0.0s;">
+          <span class="process-number">01</span>
+          <h3>Mandate &amp; Scope</h3>
+          <p>A confidential consultation to understand your goals, position and preferred structure.</p>
+        </div>
+        <div class="process-step" data-reveal style="--reveal-delay: 0.08s;">
+          <span class="process-number">02</span>
+          <h3>Strategy &amp; Structuring</h3>
+          <p>We design the optimal structure and identify the most suitable funding or investment sources.</p>
+        </div>
+        <div class="process-step" data-reveal style="--reveal-delay: 0.16s;">
+          <span class="process-number">03</span>
+          <h3>Documentation</h3>
+          <p>Financial models, information memoranda, proposals and term sheets prepared to professional standards.</p>
+        </div>
+        <div class="process-step" data-reveal style="--reveal-delay: 0.24s;">
+          <span class="process-number">04</span>
+          <h3>Negotiation &amp; Close</h3>
+          <p>We engage lenders, investors and regulators on your behalf through to final close.</p>
+        </div>
+        <div class="process-step" data-reveal style="--reveal-delay: 0.32s;">
+          <span class="process-number">05</span>
+          <h3>Ongoing Support</h3>
+          <p>Regular reporting and direct access to your relationship manager at every stage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARKETS / LIVE DATA ============ -->
+  <section class="section section-dark" id="markets">
+    <div class="container">
+      <p class="eyebrow center eyebrow-light">Stay Informed</p>
+      <h2 class="section-title center title-light">Market Pulse</h2>
+      <p class="section-lead center lead-light">
+        Live indicators to help inform your investment decisions.
+      </p>
+
+      <div class="market-grid">
+        <a class="market-card" data-reveal style="--reveal-delay: 0s;" href="https://www.bog.gov.gh/economic-data/exchange-rates/" target="_blank" rel="noopener">
+          <span class="market-card-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          <span class="market-label">USD / GHS Exchange Rate</span>
+          <span class="market-value" id="marketFx">Loading&hellip;</span>
+          <span class="market-meta" id="marketFxTime">Fetching live rate&hellip;</span>
+        </a>
+        <a class="market-card" data-reveal style="--reveal-delay: 0.1s;" href="https://www.xe.com/currencyconverter/convert/?Amount=1&amp;From=GBP&amp;To=GHS" target="_blank" rel="noopener">
+          <span class="market-card-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          <span class="market-label">GBP / GHS Exchange Rate</span>
+          <span class="market-value" id="marketGbp">Loading&hellip;</span>
+          <span class="market-meta">Derived from live USD base rate</span>
+        </a>
+        <a class="market-card" data-reveal style="--reveal-delay: 0.2s;" href="https://www.xe.com/currencyconverter/convert/?Amount=1&amp;From=EUR&amp;To=GHS" target="_blank" rel="noopener">
+          <span class="market-card-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+          <span class="market-label">EUR / GHS Exchange Rate</span>
+          <span class="market-value" id="marketEur">Loading&hellip;</span>
+          <span class="market-meta">Derived from live USD base rate</span>
+        </a>
+      </div>
+      <p class="market-disclaimer">Rates are provided for general guidance only and may differ from bank or interbank rates at the time of transaction. Click any card for live, detailed rate information.</p>
+
+      <div class="resource-links">
+        <a href="https://gse.com.gh/" target="_blank" rel="noopener" class="resource-link">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/><path d="M14 6h6v6"/></svg></span>
+          <span>Ghana Stock Exchange</span>
+          <span class="resource-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="https://www.bog.gov.gh/treasury-and-the-markets/treasury-bill-rates/" target="_blank" rel="noopener" class="resource-link">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span>
+          <span>Treasury Bill Rates</span>
+          <span class="resource-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="https://www.bog.gov.gh/monetary-policy/monetary-policy-rate/" target="_blank" rel="noopener" class="resource-link">
+          <span class="resource-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+          <span>BoG Policy Rate</span>
+          <span class="resource-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / LEADERSHIP ============ -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content" data-reveal>
+          <p class="eyebrow">Who We Are</p>
+          <h2 class="section-title">Our Purpose</h2>
+          <p class="section-lead">
+            Access to capital is one of the most critical challenges facing
+            businesses today. Skyflow BS International exists to close that gap
+            &mdash; bridging Ghanaian businesses and global investors with the
+            right capital, the right markets and the right partners, on the
+            right terms.
+          </p>
+          <p>
+            Whether you are a business raising finance, an investor seeking
+            secure and transparent opportunities, or a foreign company entering
+            Ghana for the first time, Skyflow BS International is your finance-led
+            partner from first conversation to final execution.
+          </p>
+        </div>
+        <div class="leadership-card" data-reveal style="--reveal-delay: 0.12s;">
+          <p class="eyebrow">Leadership</p>
+          <div class="leader">
+            <div class="leader-avatar" aria-hidden="true">SB</div>
+            <div>
+              <h3>Founder &amp; Managing Director</h3>
+              <p class="leader-name">Skyflow BS International Leadership Team</p>
+            </div>
+          </div>
+          <p>
+            Skyflow BS International is led by a finance-led management team with
+            backgrounds in banking, capital markets and corporate advisory across
+            Ghana and international markets &mdash; bringing institutional rigour
+            to every client mandate.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LOCATION ============ -->
+  <section class="section" id="location">
+    <div class="container">
+      <p class="eyebrow center">Visit Us</p>
+      <h2 class="section-title center">Our Location</h2>
+
+      <div class="location-grid">
+        <div class="location-card" data-reveal>
+          <h3>Skyflow BS International</h3>
+          <address>
+            The Duchess, Lagos Avenue<br />
+            East Legon, Accra, Ghana
+          </address>
+          <ul class="location-contacts">
+            <li><strong>Tel:</strong> <a href="tel:+233244683123">+233 244 683 123</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@skyflowbs.com">info@skyflowbs.com</a></li>
+            <li><strong>Web:</strong> <a href="https://www.skyflowbs.com" target="_blank" rel="noopener">www.skyflowbs.com</a></li>
+          </ul>
+        </div>
+        <div class="location-map" data-reveal style="--reveal-delay: 0.12s;">
+          <iframe
+            title="Skyflow BS International location map"
+            src="https://www.google.com/maps?q=The+Duchess+Lagos+Avenue+East+Legon+Accra+Ghana&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / BOOK A CALL ============ -->
+  <section class="section section-dark" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-intro" data-reveal>
+        <p class="eyebrow eyebrow-light">Get In Touch</p>
+        <h2 class="section-title title-light">Book a Call or Meeting</h2>
+        <p class="lead-light">
+          Tell us a little about what you need and a member of our team will get
+          back to you to schedule a confidential consultation.
+        </p>
+        <ul class="contact-list">
+          <li><strong>Phone:</strong> +233 244 683 123</li>
+          <li><strong>Email:</strong> info@skyflowbs.com</li>
+          <li><strong>Address:</strong> The Duchess, Lagos Avenue, East Legon, Accra, Ghana</li>
+        </ul>
+      </div>
+
+      <form class="contact-form" id="bookingForm" novalidate data-reveal style="--reveal-delay: 0.12s;">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" />
+          </div>
+          <div class="form-group">
+            <label for="company">Company Name</label>
+            <input type="text" id="company" name="company" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="service">Service of Interest</label>
+            <select id="service" name="service">
+              <option value="capital">Capital Advisory &amp; Corporate Finance</option>
+              <option value="investment">Investment Portfolio Services</option>
+              <option value="facilitation">Investor Facilitation Services</option>
+              <option value="other">Other / Not Sure Yet</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="meeting-type">Meeting Type</label>
+            <select id="meeting-type" name="meeting-type">
+              <option value="call">Phone Call</option>
+              <option value="video">Video Meeting</option>
+              <option value="in-person">In-Person (Accra Office)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="date" />
+          </div>
+          <div class="form-group">
+            <label for="time">Preferred Time</label>
+            <input type="time" id="time" name="time" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell us a bit more</label>
+          <textarea id="message" name="message" rows="4" placeholder="What would you like to discuss?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold form-submit">Request Consultation</button>
+        <p class="form-success" id="formSuccess" role="status">
+          Thank you &mdash; your request has been received. Our team will be in touch shortly to confirm your meeting.
+        </p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ SERVICE MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <p class="eyebrow" id="modalEyebrow">Service</p>
+    <h3 id="modalTitle">Title</h3>
+    <p id="modalDescription"></p>
+    <ul class="modal-list" id="modalList"></ul>
+    <a href="#contact" class="btn btn-gold modal-cta">Book a Consultation</a>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text footer-logo">SKYFLOW <em>BS</em><br /><small>INTERNATIONAL</small></span>
+      <p>Capital Advisory &amp; Corporate Finance &middot; Investment Portfolio Services &middot; Investor Facilitation Services</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#markets">Markets</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p>The Duchess, Lagos Avenue<br />East Legon, Accra, Ghana</p>
+      <p><a href="tel:+233244683123">+233 244 683 123</a></p>
+      <p><a href="mailto:info@skyflowbs.com">info@skyflowbs.com</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Skyflow BS International. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================
+   Skyflow BS International — Main Script
+   ============================================ */
+
+document.addEventListener("DOMContentLoaded", () => {
+  setFooterYear();
+  setupMobileNav();
+  setupServiceModal();
+  setupBookingForm();
+  loadLiveRates();
+  setupScrollReveal();
+  setupScrollProgress();
+  setupHeaderScroll();
+  setupCustomCursor();
+  setupMagneticButtons();
+});
+
+/* ---------- Scroll progress bar ---------- */
+function setupScrollProgress() {
+  const bar = document.getElementById("scrollProgress");
+  if (!bar) return;
+
+  const update = () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    bar.style.width = `${pct}%`;
+  };
+
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+}
+
+/* ---------- Header condense on scroll ---------- */
+function setupHeaderScroll() {
+  const header = document.getElementById("header");
+  if (!header) return;
+
+  const update = () => {
+    header.classList.toggle("scrolled", window.scrollY > 40);
+  };
+
+  window.addEventListener("scroll", update, { passive: true });
+  update();
+}
+
+/* ---------- Custom cursor ---------- */
+function setupCustomCursor() {
+  if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
+
+  const dot = document.createElement("div");
+  dot.className = "cursor-dot";
+  const ring = document.createElement("div");
+  ring.className = "cursor-ring";
+  document.body.append(dot, ring);
+  document.body.classList.add("custom-cursor");
+
+  let mouseX = -100;
+  let mouseY = -100;
+  let ringX = -100;
+  let ringY = -100;
+
+  document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+    dot.style.transform = `translate(${mouseX}px, ${mouseY}px) translate(-50%, -50%)`;
+  });
+
+  function animateRing() {
+    ringX += (mouseX - ringX) * 0.18;
+    ringY += (mouseY - ringY) * 0.18;
+    ring.style.transform = `translate(${ringX}px, ${ringY}px) translate(-50%, -50%)`;
+    requestAnimationFrame(animateRing);
+  }
+  animateRing();
+
+  const hoverSelector = "a, button, input, textarea, select, .market-card, .pillar-card, [data-service]";
+  document.addEventListener("mouseover", (e) => {
+    if (e.target.closest(hoverSelector)) ring.classList.add("is-hovering");
+  });
+  document.addEventListener("mouseout", (e) => {
+    if (e.target.closest(hoverSelector)) ring.classList.remove("is-hovering");
+  });
+}
+
+/* ---------- Magnetic buttons ---------- */
+function setupMagneticButtons() {
+  if (window.matchMedia("(hover: none), (pointer: coarse)").matches) return;
+
+  document.querySelectorAll(".btn-gold").forEach((btn) => {
+    btn.addEventListener("mousemove", (e) => {
+      const rect = btn.getBoundingClientRect();
+      const x = (e.clientX - rect.left - rect.width / 2) * 0.3;
+      const y = (e.clientY - rect.top - rect.height / 2) * 0.3;
+      btn.style.transition = "transform 0.05s linear";
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    btn.addEventListener("mouseleave", () => {
+      btn.style.transition = "transform 0.3s ease";
+      btn.style.transform = "translate(0, 0)";
+    });
+  });
+}
+
+/* ---------- Scroll reveal ---------- */
+function setupScrollReveal() {
+  const items = document.querySelectorAll("[data-reveal]");
+  if (!items.length) return;
+
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("in-view"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  items.forEach((el) => observer.observe(el));
+}
+
+/* ---------- Footer year ---------- */
+function setFooterYear() {
+  const yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+}
+
+/* ---------- Mobile nav ---------- */
+function setupMobileNav() {
+  const header = document.getElementById("header");
+  const toggle = document.getElementById("navToggle");
+  if (!toggle) return;
+
+  toggle.addEventListener("click", () => {
+    const isOpen = header.classList.toggle("nav-open");
+    toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+  });
+
+  document.querySelectorAll("#primaryNav a, .header-cta").forEach((link) => {
+    link.addEventListener("click", () => {
+      header.classList.remove("nav-open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
+  });
+}
+
+/* ---------- Service modal (globe + pillar cards) ---------- */
+const serviceData = {
+  capital: {
+    title: "Capital Advisory & Corporate Finance",
+    description:
+      "We connect businesses to the right funding — from Ghana's commercial banks and development finance institutions to international capital markets — and provide expert restructuring and corporate advisory.",
+    items: [
+      ["Local Capital Raising", "Access funding from Ghana's commercial banks, DFIs and microfinance providers."],
+      ["DBG, EXIM & ADB Financing", "Facilitated access to Development Bank Ghana, EXIM Bank Ghana and Agricultural Development Bank facilities."],
+      ["GSE Listing Advisory", "Advice on listing on the Ghana Stock Exchange or Ghana Alternative Market (GAX)."],
+      ["Venture Capital & Angel Placement", "Connecting high-growth businesses with VC funds and angel networks."],
+      ["International Development Finance", "Bankable proposals for IFC, AfDB, Afreximbank, USAID DFC and the EIB."],
+      ["Private Equity Placement", "Origination and structuring of private equity transactions with regional and global funds."],
+      ["Eurobond & Debt Capital Markets", "Advisory on Eurobond issuance and medium-term notes for corporates."],
+      ["Trade Finance & Export Credit", "Letters of credit, bank guarantees and ECA-backed facilities for cross-border trade."],
+      ["Business & Debt Restructuring", "Practical restructuring plans and lender renegotiation to restore profitability."],
+      ["Mergers, Acquisitions & Due Diligence", "Full M&A lifecycle support, financial due diligence and business valuation."],
+    ],
+  },
+  investment: {
+    title: "Investment Portfolio Services",
+    description:
+      "Carefully curated investment opportunities across Ghana and global markets — secure, transparent and fully investor-controlled. We provide the intelligence; you decide where your money goes.",
+    items: [
+      ["Real Estate & Property", "Residential and commercial property across Accra, Kumasi, Tema and emerging corridors."],
+      ["Treasury Bills & Government Securities", "Risk-free instruments backed by the Government of Ghana with competitive yields."],
+      ["Ghana Stock Exchange (GSE)", "Access to listed equities across banking, telecoms, manufacturing and consumer goods."],
+      ["Agricultural Investment", "Structured investments in cocoa, cashew, soy and rice value chains."],
+      ["Infrastructure & Energy Projects", "Participation in renewable energy, road and housing development projects."],
+      ["Mutual Funds & Unit Trusts", "Diversified pooled vehicles managed by licensed Ghanaian fund managers."],
+      ["International Stock Markets", "Guided access to NYSE, NASDAQ, LSE and other global exchanges."],
+      ["Fixed Income & Global Bonds", "Investment-grade sovereign and corporate bonds across global markets."],
+      ["REITs", "Income-generating real estate exposure in the UK, USA, UAE and beyond."],
+      ["Private Equity & Venture Capital", "Curated opportunities in high-growth private companies across Africa, Europe and North America."],
+      ["Commodities & Precious Metals", "Gold, silver, oil and agricultural commodities for portfolio diversification."],
+      ["Eurobonds & African Sovereign Bonds", "USD-denominated yields from investment-grade African issuers."],
+    ],
+  },
+  facilitation: {
+    title: "Investor Facilitation Services",
+    description:
+      "Your trusted gateway to doing business in Ghana. We guide foreign and local investors through every regulatory, legal and commercial requirement — from registration to full operation.",
+    items: [
+      ["Business Registration", "Full registration with the Registrar General's Department, including entity selection."],
+      ["GIPC Registration & Incentives", "Application support and advice on tax holidays, repatriation rights and guarantees."],
+      ["Free Zones Registration", "End-to-end Free Zones Authority applications for export-oriented businesses."],
+      ["Permits, Licences & Sector Approvals", "Liaison with Bank of Ghana, GRA, FDA, Minerals Commission and other regulators."],
+      ["Immigration & Work Permits", "Work and residence permit applications and visa category guidance."],
+      ["Banking Setup", "Support opening corporate bank accounts and completing KYC documentation."],
+      ["Loan Facilitation", "Connections to DFIs and commercial lenders, with financial modelling support."],
+      ["Land Acquisition Advisory", "Due diligence on title, encumbrances and Lands Commission registration."],
+      ["Investment & Project Finance Advisory", "Capital structuring, feasibility assessment and investor matchmaking."],
+      ["Market Entry & Feasibility Studies", "Research-backed assessments of competitive landscape and projections."],
+      ["Tax Planning & GRA Compliance", "Corporate income tax, VAT, withholding tax and transfer pricing support."],
+      ["HR & Payroll Compliance", "Employment law, SSNIT obligations and statutory payroll structuring."],
+    ],
+  },
+};
+
+function setupServiceModal() {
+  const overlay = document.getElementById("modalOverlay");
+  const closeBtn = document.getElementById("modalClose");
+  const titleEl = document.getElementById("modalTitle");
+  const descEl = document.getElementById("modalDescription");
+  const listEl = document.getElementById("modalList");
+  const eyebrowEl = document.getElementById("modalEyebrow");
+
+  if (!overlay) return;
+
+  document.querySelectorAll("[data-service]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+      e.preventDefault();
+      const data = serviceData[el.dataset.service];
+      if (!data) return;
+
+      eyebrowEl.textContent = "Service Overview";
+      titleEl.textContent = data.title;
+      descEl.textContent = data.description;
+      listEl.innerHTML = "";
+
+      data.items.forEach(([name, desc]) => {
+        const li = document.createElement("li");
+        li.innerHTML = `<strong>${name}</strong> — ${desc}`;
+        listEl.appendChild(li);
+      });
+
+      overlay.classList.add("open");
+      document.body.style.overflow = "hidden";
+    });
+  });
+
+  function closeModal() {
+    overlay.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  closeBtn.addEventListener("click", closeModal);
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay) closeModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeModal();
+  });
+
+  // Close modal automatically when "Book a Consultation" is clicked from within it
+  overlay.querySelector(".modal-cta").addEventListener("click", closeModal);
+}
+
+/* ---------- Booking form ---------- */
+function setupBookingForm() {
+  const form = document.getElementById("bookingForm");
+  const success = document.getElementById("formSuccess");
+  if (!form) return;
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+    success.classList.add("visible");
+    form.reset();
+    success.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  });
+}
+
+/* ---------- Live FX rates ---------- */
+async function loadLiveRates() {
+  const heroFx = document.getElementById("fxRate");
+  const heroTime = document.getElementById("fxTime");
+  const marketFx = document.getElementById("marketFx");
+  const marketFxTime = document.getElementById("marketFxTime");
+  const marketGbp = document.getElementById("marketGbp");
+  const marketEur = document.getElementById("marketEur");
+
+  try {
+    const res = await fetch("https://open.er-api.com/v6/latest/USD");
+    if (!res.ok) throw new Error("Network response was not ok");
+    const data = await res.json();
+
+    const ghs = data.rates && data.rates.GHS;
+    const gbp = data.rates && data.rates.GBP;
+    const eur = data.rates && data.rates.EUR;
+
+    if (ghs) {
+      const formatted = `1 USD = ${ghs.toFixed(2)} GHS`;
+      heroFx.textContent = formatted;
+      marketFx.textContent = formatted;
+    }
+
+    if (ghs && gbp) {
+      marketGbp.textContent = `1 GBP = ${(ghs / gbp).toFixed(2)} GHS`;
+    }
+
+    if (ghs && eur) {
+      marketEur.textContent = `1 EUR = ${(ghs / eur).toFixed(2)} GHS`;
+    }
+
+    const updated = data.time_last_update_utc
+      ? new Date(data.time_last_update_utc)
+      : new Date();
+    const timeLabel = `Updated ${updated.toLocaleString(undefined, {
+      dateStyle: "medium",
+      timeStyle: "short",
+    })}`;
+
+    heroTime.textContent = timeLabel;
+    marketFxTime.textContent = timeLabel;
+  } catch (err) {
+    const fallback = "Rate unavailable";
+    heroFx.textContent = fallback;
+    marketFx.textContent = fallback;
+    marketGbp.textContent = fallback;
+    marketEur.textContent = fallback;
+    heroTime.textContent = "Live data temporarily unavailable";
+    marketFxTime.textContent = "Live data temporarily unavailable";
+  }
+}
+
+</script>
+</body>
+</html>
